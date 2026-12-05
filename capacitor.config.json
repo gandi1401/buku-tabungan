@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.bukutabunganku.pribadi",
+  "appName": "Buku Tabungan",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
