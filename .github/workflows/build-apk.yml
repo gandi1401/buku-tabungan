@@ -35,8 +35,14 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
+      - name: Install Capacitor Assets
+        run: npm install --save-dev @capacitor/assets
+
       - name: Create Android Project
         run: npx cap add android
+
+      - name: Generate App Icon
+        run: npx capacitor-assets generate --android
 
       - name: Sync Android Project
         run: npx cap sync android
